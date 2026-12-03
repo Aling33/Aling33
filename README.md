@@ -16,7 +16,7 @@
 - [Eigenwise/atomic-agents](https://github.com/Eigenwise/atomic-agents) · 1 PR · ★ 6.4k
 - [qdrant/fastembed](https://github.com/qdrant/fastembed) · 1 PR · ★ 3.3k
 - [ZHangZHengEric/Sage](https://github.com/ZHangZHengEric/Sage) · 2 PRs · ★ 1.2k
-- [DeepGym/deepgym](https://github.com/DeepGym/deepgym) · 3 PRs · ★ 22
+- [DeepGym/deepgym](https://github.com/DeepGym/deepgym) · 3 PRs · ★ 76
 
 </details>
 <!-- CONTRIB:END -->
