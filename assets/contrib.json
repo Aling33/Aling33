@@ -3,14 +3,14 @@
   "scope": "upstream",
   "visibility": "public",
   "query": "author:Aling33 type:pr is:merged is:public -user:Aling33",
-  "total_merged": 35,
+  "total_merged": 36,
   "last_merged": "2026-12",
   "complete": true,
   "repo_count": 12,
   "repos": [
     {
       "repo": "langgenius/dify",
-      "stars": 163265,
+      "stars": 163322,
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "owner": "langgenius",
       "logo": {
@@ -24,7 +24,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 86599,
+      "stars": 86609,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -33,12 +33,12 @@
         "mime": "image/png"
       },
       "logo_src": "avatar",
-      "prs": 14,
+      "prs": 15,
       "prs_exact": true
     },
     {
       "repo": "Tencent/WeKnora",
-      "stars": 39669,
+      "stars": 39694,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -52,8 +52,8 @@
     },
     {
       "repo": "QwenLM/qwen-code",
-      "stars": 31454,
-      "desc": "An open-source AI coding agent that lives in your terminal.",
+      "stars": 31471,
+      "desc": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "owner": "QwenLM",
       "logo": {
         "kind": "raster",
@@ -66,7 +66,7 @@
     },
     {
       "repo": "comet-ml/opik",
-      "stars": 23660,
+      "stars": 23661,
       "desc": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "owner": "comet-ml",
       "logo": {
@@ -80,7 +80,7 @@
     },
     {
       "repo": "1Panel-dev/MaxKB",
-      "stars": 23420,
+      "stars": 23428,
       "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
       "owner": "1Panel-dev",
       "logo": {
@@ -94,7 +94,7 @@
     },
     {
       "repo": "opensandbox-group/OpenSandbox",
-      "stars": 18516,
+      "stars": 18526,
       "desc": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "owner": "opensandbox-group",
       "logo": {
@@ -108,7 +108,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "stars": 17133,
+      "stars": 17149,
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "owner": "The-PR-Agent",
       "logo": {
@@ -122,7 +122,7 @@
     },
     {
       "repo": "Eigenwise/atomic-agents",
-      "stars": 6368,
+      "stars": 6370,
       "desc": "Building AI agents, atomically",
       "owner": "Eigenwise",
       "logo": {
@@ -136,7 +136,7 @@
     },
     {
       "repo": "qdrant/fastembed",
-      "stars": 3390,
+      "stars": 3391,
       "desc": "Fast, Accurate, Lightweight Python library to make State of the Art Embedding",
       "owner": "qdrant",
       "logo": {
@@ -150,7 +150,7 @@
     },
     {
       "repo": "ZHangZHengEric/Sage",
-      "stars": 1217,
+      "stars": 1216,
       "desc": "An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and multi-agent workflows.",
       "owner": "ZHangZHengEric",
       "logo": {
@@ -164,7 +164,7 @@
     },
     {
       "repo": "DeepGym/deepgym",
-      "stars": 82,
+      "stars": 86,
       "desc": "RL environments with verifiable rewards you can trust: QA-gated gyms, sandboxed verifiers and agent traces.",
       "owner": "DeepGym",
       "logo": {
@@ -177,5 +177,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-18T09:52:35.615057+00:00"
+  "generated_at": "2026-12-19T09:27:43.526909+00:00"
 }
