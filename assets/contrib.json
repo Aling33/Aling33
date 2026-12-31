@@ -10,7 +10,7 @@
   "repos": [
     {
       "repo": "langgenius/dify",
-      "stars": 163977,
+      "stars": 164031,
       "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "owner": "langgenius",
       "logo": {
@@ -24,7 +24,7 @@
     },
     {
       "repo": "bytedance/deer-flow",
-      "stars": 87629,
+      "stars": 87998,
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "owner": "bytedance",
       "logo": {
@@ -38,7 +38,7 @@
     },
     {
       "repo": "Tencent/WeKnora",
-      "stars": 40295,
+      "stars": 40350,
       "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "owner": "Tencent",
       "logo": {
@@ -52,7 +52,7 @@
     },
     {
       "repo": "QwenLM/qwen-code",
-      "stars": 31696,
+      "stars": 31730,
       "desc": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "owner": "QwenLM",
       "logo": {
@@ -66,7 +66,7 @@
     },
     {
       "repo": "1Panel-dev/MaxKB",
-      "stars": 23789,
+      "stars": 23811,
       "desc": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
       "owner": "1Panel-dev",
       "logo": {
@@ -80,7 +80,7 @@
     },
     {
       "repo": "comet-ml/opik",
-      "stars": 23744,
+      "stars": 23746,
       "desc": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "owner": "comet-ml",
       "logo": {
@@ -94,7 +94,7 @@
     },
     {
       "repo": "opensandbox-group/OpenSandbox",
-      "stars": 18700,
+      "stars": 18716,
       "desc": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "owner": "opensandbox-group",
       "logo": {
@@ -108,7 +108,7 @@
     },
     {
       "repo": "The-PR-Agent/pr-agent",
-      "stars": 17354,
+      "stars": 17376,
       "desc": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "owner": "The-PR-Agent",
       "logo": {
@@ -122,13 +122,13 @@
     },
     {
       "repo": "Eigenwise/atomic-agents",
-      "stars": 6379,
+      "stars": 6383,
       "desc": "Building AI agents, atomically",
       "owner": "Eigenwise",
       "logo": {
         "kind": "raster",
-        "b64": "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",
-        "mime": "image/png"
+        "b64": "/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAEAAQAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/ANjaKbsqbFAXmoAr+XmmtHxWbrWu/YZlsLCE3epSD5YUBO0epxWdqGi+K73Tl3ztbTk7sRuEOPQkVLkluaRpylsbrxe1VZI65K3h8aaJJ5kkov4Ry0LvuJHsTzmup0zU7bWrQz2+5XQ7ZYnGGjb0IoTT2CUJR3REyYqCRK0XjqtIvWmSdNtFJjmn00jIOOuKuxFyXwf4djs7W51a4UPfX8jSM55KJk7UHsB+prTu49xJFcxd32uafoFqkNy4aG3Bkjgt/MYgcdSQMk9hVjU7ub/hFYJPMlWW7Tncu1x9fQ1ySPUpaKyIbzYZWAZcjsDXB3F02k+PLR0G1LvEUoHRs8A/gcVdttOaG6yunl1KgtOLk7gfTGaZrtoz3+j3QRnaC5Ule5HX+lKDUZBWTnDY6yVD6VUmhdGIZSD6EV0b2P8Ao8j46DNdTrHh+31Pw9BdqAlzHbq24D7wx0NdR5py5WmEVNimMK1sZXNi3ihm0qEsgbGQQR71z3jO5gFrAg8xSkmzAjIA/wDre9b2kShoJbfOHzuSsLxPaXabBuifzP4mjZv64riqxtJo9bDTUoozoJiNP3EYbHNQadZnU9Zt0ZMrG4kPtiq9sj20TrM+5m9BgDn05q1oGpQW/iKDzLuOFXypV/4/ofas6avKxtiJ2g2jvZbXFjKMfwH+VdHAu/wtGP8Ap1A/8dqhLErWr7eQVP8AKrdlm38OxliTEYec/wAJx/Ku6x45wxFN2k029uorCymu5ziOJSzV4/J4z1vUfNvnvpIoAWaK3g+QAA8Akct+JrUxO/17x1pPhicJLM8l4vIigGSv1PQVvX+qXWq+G7LVPsw8qeBJgAeV3KDgg9wa+erGzkvLz7XdtvZ3J+bnnPNfTdrBHJ4Z06EgFHjVQKwrq6TOvDNxk7HmhbUb1juXy4u+OTVPXRd2mkTnT2jWWJN5Dxq4KjrwwIz3r02+0gI0VrDGBn5mNeYfES7XSbeW0jOZbobCAeQvf+dcsYvmVjtnOPI+YufDn4jXaQHT72Z7ojJEbbQQuP4OR78YP4V6p/wkVvqHg1m07zbvbGRIsGMxAd2BIJ/Cvkt4GgfEoKS8HaeCK6Twx4x1Hw9LhLiTyMYK5/T6H0/wrqcZLY866Z//2Q==",
+        "mime": "image/jpeg"
       },
       "logo_src": "avatar",
       "prs": 1,
@@ -136,7 +136,7 @@
     },
     {
       "repo": "qdrant/fastembed",
-      "stars": 3405,
+      "stars": 3408,
       "desc": "Fast, Accurate, Lightweight Python library to make State of the Art Embedding",
       "owner": "qdrant",
       "logo": {
@@ -164,7 +164,7 @@
     },
     {
       "repo": "DeepGym/deepgym",
-      "stars": 118,
+      "stars": 121,
       "desc": "RL environments with verifiable rewards you can trust: QA-gated gyms, sandboxed verifiers and agent traces.",
       "owner": "DeepGym",
       "logo": {
@@ -177,5 +177,5 @@
       "prs_exact": true
     }
   ],
-  "generated_at": "2026-12-30T10:57:38.026849+00:00"
+  "generated_at": "2026-12-31T11:17:57.385988+00:00"
 }
